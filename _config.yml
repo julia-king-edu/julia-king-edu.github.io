@@ -12,7 +12,7 @@ title                    : "Julia King"
 title_separator          : "-"
 name                     : &name "Julia King"
 description              : &description "website of Julia King"
-url                      : https://julia-king-edu.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url                      : https://julia-king.de # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "julia-king-edu/julia-king-edu.github.io"
 
