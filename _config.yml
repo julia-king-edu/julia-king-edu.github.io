@@ -24,9 +24,9 @@ author:
   avatar           : "profile.png"
   name             : "Julia King"
   pronouns         : "she/her"  
-  bio              : "Graduate Student in Social and Economic Data Science"
+  bio              : "M.Sc. Social and Economic Data Science"
   location         : "Konstanz"
-  employer         : "University of Konstanz"
+  employer         : # "University of Konstanz"
   uri              : # URL
   email            : #"none@example.org" 
 
