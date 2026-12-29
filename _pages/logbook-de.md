@@ -66,9 +66,11 @@ Der gesamte Quellcode, die Versionshistorie und die Datenschutzdetails sind vor 
 - **Skills-Bibliothek & Skillsketten** — Die App enthält eine Auswahl vordefinierter Skills (aufgeteilt in Hochstress, Krisenbewältigung, Gefühlsregulation, Achtsamkeit). Eigene Skills können ergänzt werden. Bei aktivierten Dissoziationsfunktionen können für **Hochspannung** und **Dissoziation** getrennte Skillsketten angelegt werden.
 - **Krisensicherheit, Verhaltensanalyse & Dissoziationstagebuch** — Hohe Anspannung (`≥ 7/10`) oder erhöhte Suizidgedanken öffnen ein Popup mit Skillskette und Notfallkontakten. Das Popup ist auch jederzeit über den Notfall-Button unten rechts erreichbar. Bei hoher Anspannung kann eine **Verhaltensanalyse** oder das **Dissoziationstagebuch** ausgefüllt werden, damit die Situation in der Therapie besprochen werden kann.
 - **Optionale Dissoziationsfunktionen** — In den Einstellungen können alle auf Dissoziationen bezogenen Funktionen aktiviert oder deaktiviert werden. So bleibt die App übersichtlicher, wenn Dissoziationen kein Thema sind.
-- **Einstellungen & Erinnerungen** — Globale Einstellungen (Theme, Deutsch/Englisch, Start-Tab, Tagesbeginn) sind auf jedem Tab verfügbar, tab-spezifische Einstellungen bleiben auf den jeweiligen Tabs aufgeteilt. Erinnerungen lassen sich optional pro Tab einstellen.
+- **Einstellungen & Erinnerungen** — Globale Einstellungen (Theme, Deutsch/Englisch, Start-Tab, Tagesbeginn und frei wählbarer Wochenbeginn passend zum Therapierhythmus) sind auf jedem Tab verfügbar, tab-spezifische Einstellungen bleiben auf den jeweiligen Tabs aufgeteilt. Erinnerungen lassen sich optional pro Tab einstellen.
 
 [Beispiel-Wochenbericht öffnen (PDF)](/files/logbook/beispiel-wochenbericht-de.pdf){: .btn .btn--inverse}
+
+*Hinweis: Der Beispielbericht beginnt am Freitag (Freitag–Donnerstag), passend zu einer hypothetischen Person mit Therapiesitzungen am Freitag – in den Einstellungen lässt sich jeder Wochentag als erster Tag der Woche festlegen.*
 
 ## Datenschutz & Sicherheit
 

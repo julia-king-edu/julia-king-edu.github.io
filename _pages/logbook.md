@@ -67,9 +67,11 @@ The entire source code, version history, and privacy details can be inspected on
 - **Skills Library & Skill Chains** — Includes a selection of predefined skills (grouped into high distress, crisis survival, emotion regulation, and mindfulness). Custom skills can be added. When dissociation features are enabled, separate skill chains can be set up for **High Tension** and **Dissociation**.
 - **Crisis Safety, Chain Analysis & Dissociation Diary** — High tension (`≥ 7/10`) or elevated suicidal ideation opens a popup with your skill chain and emergency contacts. The popup is also always reachable via the emergency button in the bottom right. At high tension, you can fill out a **Chain Analysis** or the **Dissociation Diary** so the situation can be discussed in therapy.
 - **Optional Dissociation Features** — All dissociation-related features can be enabled or disabled in settings. This keeps the app simpler when dissociation is not a concern.
-- **Settings & Reminders** — Global settings (theme, English/German, default launch tab, day start time) are available on every tab, while tab-specific settings stay split across their respective tabs. Reminders can optionally be set per tab.
+- **Settings & Reminders** — Global settings (theme, English/German, default launch tab, day start time, and customizable week start day to match your therapy schedule) are available on every tab, while tab-specific settings stay split across their respective tabs. Reminders can optionally be set per tab.
 
 [Open Sample Weekly Report (PDF)](/files/logbook/example-weekly-report-en.pdf){: .btn .btn--inverse}
+
+*Note: The sample PDF starts on Friday (Friday–Thursday) to match a hypothetical user with therapy sessions on Fridays—any weekday can be set as the first day of the week in settings.*
 
 ## Data safety & privacy
 
