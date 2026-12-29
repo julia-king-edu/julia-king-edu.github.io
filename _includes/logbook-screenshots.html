@@ -1,0 +1,42 @@
+{% assign lb_lang = include.lang | default: "en" %}
+{% if lb_lang == "de" %}
+  {% assign lbl_curve = "Digitale Spannungskurve" %}
+  {% assign lbl_chain = "Interaktive Skillskette" %}
+  {% assign lbl_log = "Tages- &amp; Wochenprotokoll" %}
+  {% assign lbl_goals = "Tages- &amp; Wochenziele" %}
+  {% assign lbl_review = "Wöchentliche Zusammenfassungen &amp; PDF-Export" %}
+  {% assign lbl_themes = "Hell- &amp; Dunkel-Themes" %}
+  {% assign lbl_material = "Material You Theme" %}
+{% else %}
+  {% assign lbl_curve = "Digital Tension Curve" %}
+  {% assign lbl_chain = "Interactive Skills Chain" %}
+  {% assign lbl_log = "Daily &amp; Weekly Log" %}
+  {% assign lbl_goals = "Daily &amp; Weekly Goals" %}
+  {% assign lbl_review = "Weekly Summaries &amp; PDF Export" %}
+  {% assign lbl_themes = "Light &amp; Dark Themes" %}
+  {% assign lbl_material = "Material You Theme" %}
+{% endif %}
+
+<div class="lb-gallery">
+  <a class="lb-shot" href="/images/logbook/{{ lb_lang }}/curve.png" title="{{ lbl_curve }}">
+    <img src="/images/logbook/{{ lb_lang }}/curve.png" alt="{{ lbl_curve }}">
+  </a>
+  <a class="lb-shot" href="/images/logbook/{{ lb_lang }}/chain.png" title="{{ lbl_chain }}">
+    <img src="/images/logbook/{{ lb_lang }}/chain.png" alt="{{ lbl_chain }}">
+  </a>
+  <a class="lb-shot" href="/images/logbook/{{ lb_lang }}/log.png" title="{{ lbl_log }}">
+    <img src="/images/logbook/{{ lb_lang }}/log.png" alt="{{ lbl_log }}">
+  </a>
+  <a class="lb-shot" href="/images/logbook/{{ lb_lang }}/goals.png" title="{{ lbl_goals }}">
+    <img src="/images/logbook/{{ lb_lang }}/goals.png" alt="{{ lbl_goals }}" loading="lazy">
+  </a>
+  <a class="lb-shot" href="/images/logbook/{{ lb_lang }}/review.png" title="{{ lbl_review }}">
+    <img src="/images/logbook/{{ lb_lang }}/review.png" alt="{{ lbl_review }}" loading="lazy">
+  </a>
+  <a class="lb-shot" href="/images/logbook/{{ lb_lang }}/goals-combined.png" title="{{ lbl_themes }}">
+    <img src="/images/logbook/{{ lb_lang }}/goals-combined.png" alt="{{ lbl_themes }}" loading="lazy">
+  </a>
+  <a class="lb-shot" href="/images/logbook/{{ lb_lang }}/review-combined.png" title="{{ lbl_material }}">
+    <img src="/images/logbook/{{ lb_lang }}/review-combined.png" alt="{{ lbl_material }}" loading="lazy">
+  </a>
+</div>
