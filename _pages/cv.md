@@ -1,10 +1,13 @@
 ---
 layout: archive
 title: "CV"
-permalink: /cv/
+permalink: /en/cv/
+lang: en
+alt_url: /de/cv/
 author_profile: true
 redirect_from:
-  - /resume
+  - /cv/
+  - /resume/
 ---
 
 {% include base_path %}
@@ -16,9 +19,9 @@ Education
 
 Projects
 ======
-* **[Logbook](/logbook/)** ([GitHub](https://github.com/julia-king-edu/logbook-dbt)) — 2026
+* **[Logbook](/en/logbook/)** ([GitHub](https://github.com/julia-king-edu/logbook-dbt)) — 2026
   * Local-first Dialectical Behavior Therapy (DBT) companion app built with Flutter and Dart
-  * Encrypted SQLite/SQLCipher storage (Drift), AES-256-GCM `.logbook` backups, vector A4 landscape PDF reporting, and English/German localization
+  * Encrypted SQLite/SQLCipher storage (Drift), AES-256-GCM `.logbook` backups, PDF reports, and English/German localization
 
 Work experience
 ======
@@ -48,6 +51,7 @@ Skills
 
 Teaching
 ======
-  <ul>{% for post in site.teaching reversed %}
+{% assign teaching_en = site.teaching | where: "lang", "en" %}
+  <ul>{% for post in teaching_en reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>

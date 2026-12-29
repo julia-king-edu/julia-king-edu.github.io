@@ -1,65 +1,33 @@
 ---
-layout: splash
-title: "Logbook – DBT Companion App"
-permalink: /logbook/
-excerpt: "A free, offline-first Dialectical Behavior Therapy (DBT) companion app for Android. Digitize your Weekly Protocol, 24-hour Tension Curve, Skills Chain, and Dissociation Diary with encrypted local storage and therapy-ready PDF exports."
+layout: single
+title: "Logbook"
+permalink: /en/logbook/
+lang: en
+alt_url: /de/logbook/
+author_profile: true
+excerpt: "A free, local companion app for Dialectical Behavior Therapy (DBT) on Android. Digitizes Weekly Protocol, 24-hour Tension Curve, Skills Chain, and Dissociation Diary. Supports PDF export for therapy."
 og_image: logbook/en/feature_graphic.png
 redirect_from:
-  - /loogbook
+  - /logbook/
   - /loogbook/
 ---
 
-<div class="lb-store">
+<div class="lb-page">
 
-  <!-- Page Language Switcher -->
-  <div class="lb-top-bar">
-    <nav class="lb-page-lang" aria-label="Page language">
-      <span class="lb-page-lang__item is-active" aria-current="page">English</span>
-      <a class="lb-page-lang__item" href="/logbook/de/" hreflang="de">Deutsch</a>
-    </nav>
+  <!-- Intro -->
+  <div class="lb-intro">
+    <img class="lb-icon" src="/images/logbook/icon.png" alt="Logbook app icon" width="48" height="48">
+    <div class="lb-intro__text">
+      <p>Logbook digitizes classic DBT worksheets (<em>Weekly Protocol</em>, <em>Tension Curve</em>, <em>Dissociation Diary</em>) into clear tabs. A PDF export in a familiar format makes sharing with therapists easy.</p>
+    </div>
   </div>
 
-  <!-- App Store Header / Hero -->
-  <section class="lb-hero">
-    <img class="lb-icon" src="/images/logbook/icon.png" alt="Logbook app icon" width="96" height="96">
-    <div class="lb-hero__body">
-      <div class="lb-title-row">
-        <h1 class="lb-title">Logbook</h1>
-        <span id="lb-version-badge" class="lb-version-badge" hidden></span>
-      </div>
-      <p class="lb-tagline">Offline-first Dialectical Behavior Therapy (DBT) companion app</p>
-      <p class="lb-byline">By Julia King · Free &amp; Open Source · Android</p>
-      <div class="lb-actions">
-        <a class="lb-btn lb-btn--primary" href="#install"><i class="fa-brands fa-android" aria-hidden="true"></i> Install on Android</a>
-        <a class="lb-btn lb-btn--secondary" id="lb-apk-hero-btn" href="https://github.com/julia-king-edu/logbook-dbt/releases/latest"><i class="fa-solid fa-download" aria-hidden="true"></i> Download APK</a>
-        <a class="lb-btn lb-btn--ghost" href="https://github.com/julia-king-edu/logbook-dbt"><i class="fa-brands fa-github" aria-hidden="true"></i> Source on GitHub</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Quick-Glance Strip -->
-  <section class="lb-stats" aria-label="App highlights">
-    <div class="lb-stat">
-      <strong>100% Offline</strong>
-      <span>No account or cloud</span>
-    </div>
-    <div class="lb-stat">
-      <strong>Encrypted</strong>
-      <span>SQLCipher &amp; AES-256</span>
-    </div>
-    <div class="lb-stat">
-      <strong>Private</strong>
-      <span>No ads or tracking</span>
-    </div>
-    <div class="lb-stat">
-      <strong>Bilingual</strong>
-      <span>English &amp; Deutsch</span>
-    </div>
-    <div class="lb-stat">
-      <strong>PDF Export</strong>
-      <span>Therapy-ready A4</span>
-    </div>
-  </section>
+  <div class="lb-actions">
+    <a class="lb-btn lb-btn--primary" href="#install"><i class="fa-brands fa-android" aria-hidden="true"></i> Install on Android</a>
+    <a class="lb-btn lb-btn--secondary" id="lb-apk-hero-btn" href="https://github.com/julia-king-edu/logbook-dbt/releases/latest"><i class="fa-solid fa-download" aria-hidden="true"></i> Download APK</a>
+    <a class="lb-btn lb-btn--ghost" href="https://github.com/julia-king-edu/logbook-dbt"><i class="fa-brands fa-github" aria-hidden="true"></i> Source on GitHub</a>
+    <span id="lb-version-badge" class="lb-version-badge" hidden></span>
+  </div>
 
   <!-- Screenshots Carousel -->
   <section class="lb-gallery-section" aria-label="Screenshots">
@@ -101,8 +69,8 @@ redirect_from:
 
   <!-- Install on Android -->
   <section id="install">
-    <h2>Install on Android</h2>
-    <p class="lb-section-lead">Logbook is distributed directly from GitHub Releases — no Google account or Play Store required.</p>
+    <h2>Installation (Android)</h2>
+    <p class="lb-section-lead">Logbook is distributed directly via GitHub Releases.</p>
 
     <div class="lb-install-grid">
       <div class="lb-install-card lb-install-card--recommended">
@@ -113,91 +81,90 @@ redirect_from:
         </div>
         <ol>
           <li>Install <strong>Obtainium</strong> from the <a href="https://obtainium.imranr.dev/">Obtainium Website</a> or F-Droid.</li>
-          <li>Tap <strong>Add to Obtainium</strong> above on your phone <em>(or manually in Obtainium: tap <strong>Add App</strong>, paste <code>https://github.com/julia-king-edu/logbook-dbt</code>, and tap <strong>Add</strong>)</em>.</li>
-          <li>Tap <strong>Install</strong> and allow Android to install apps from Obtainium.</li>
-          <li>Obtainium will now notify you automatically whenever new versions are available.</li>
+          <li>The <strong>Add to Obtainium</strong> button adds the app to Obtainium. <em>(Alternatively, manually in Obtainium: <strong>Add App</strong> → paste <code>https://github.com/julia-king-edu/logbook-dbt</code> into <strong>App Source URL</strong> → <strong>Add</strong>)</em>.</li>
+          <li>If prompted, allow Obtainium to install apps.</li>
+          <li>Obtainium notifies you when new versions are available.</li>
         </ol>
       </div>
 
       <div class="lb-install-card">
         <h3>Option 2: Direct APK Download</h3>
-        <p>Download the latest <code>.apk</code> file straight from GitHub Releases and open it on your Android device.</p>
+        <p>Download the latest installation file from <a href="https://github.com/julia-king-edu/logbook-dbt/releases">GitHub Releases</a> and open it on your device.</p>
         <div class="lb-install-card__cta">
-          <a class="lb-btn lb-btn--secondary lb-btn--small" id="lb-apk-card-btn" href="https://github.com/julia-king-edu/logbook-dbt/releases/latest"><i class="fa-solid fa-download" aria-hidden="true"></i> Download Latest APK</a>
+          <a class="lb-btn lb-btn--secondary lb-btn--small" id="lb-apk-card-btn" href="https://github.com/julia-king-edu/logbook-dbt/releases/latest"><i class="fa-solid fa-download" aria-hidden="true"></i> Download Installation File</a>
         </div>
         <ol>
-          <li>Tap <strong>Download Latest APK</strong> and save the <code>.apk</code> file.</li>
-          <li>Open the downloaded file from your browser or Files app.</li>
-          <li>When prompted, allow installing apps from that source.</li>
-          <li>Tap <strong>Install</strong> to finish setup.</li>
+          <li>Tap the button above and save the <code>.apk</code> file.</li>
+          <li>Open the downloaded file.</li>
+          <li>If prompted, allow your browser or file explorer to install apps.</li>
+          <li>Tap <strong>Install</strong>.</li>
         </ol>
         <p class="lb-install-card__note">With this option, updates need to be downloaded and installed manually.</p>
       </div>
     </div>
 
     <details class="lb-details">
-      <summary>First time installing an app outside Google Play?</summary>
+      <summary>Why isn't the app on the Play Store?</summary>
       <div class="lb-details__body">
-        <p>Logbook is a free, open-source personal project distributed outside Google Play via GitHub Releases and Obtainium. Because it is downloaded outside the Play Store, Android may show a one-time prompt asking you to allow <strong>Install unknown apps</strong> (for your browser, Files app, or Obtainium) or a standard Google Play Protect notice. This is normal for sideloaded open-source apps.</p>
-        <p>You can inspect all source code, release notes, and privacy details on <a href="https://github.com/julia-king-edu/logbook-dbt">GitHub</a> before installing.</p>
+        <p>Logbook is a free, open-source personal project distributed outside Google Play via GitHub Releases and Obtainium. To publish the app on the Play Store, I would have to represent a company or organization, which is why I offer it through these channels instead. Because of this, Android may show a one-time prompt asking you to allow <strong>Install unknown apps</strong> (for your browser, Files app, or Obtainium) or a general Google Play Protect notice. This is normal for open-source apps outside the Play Store.</p>
+        <p>The entire source code, version history, and privacy details can be inspected on <a href="https://github.com/julia-king-edu/logbook-dbt">GitHub</a> before installing.</p>
       </div>
     </details>
   </section>
 
-  <!-- About & Key Features -->
+  <!-- Features -->
   <section id="features">
-    <h2>About this app</h2>
-    <p class="lb-section-lead">Logbook digitizes classic Dialectical Behavior Therapy (DBT) worksheets (<em>Weekly Protocol</em>, <em>Tension Curve</em>, <em>Dissociation Diary</em>) into clear weekly matrices, smooth tension curves, and therapy-ready PDF reports.</p>
+    <h2>Features</h2>
 
     <div class="lb-features-grid">
       <div class="lb-feature-card">
         <h3><i class="fa-solid fa-flag" aria-hidden="true"></i> Daily &amp; Weekly Goals</h3>
-        <p>Plan daily goals in a weekly 7-day view. Entered goals appear in the Daily Protocol for end-of-day evaluation and are included in the weekly PDF report.</p>
+        <p>Week-based goals page for planning daily goals. Entered goals appear in the Daily Protocol for end-of-day evaluation and are included in the weekly PDF report.</p>
       </div>
 
       <div class="lb-feature-card">
         <h3><i class="fa-solid fa-chart-line" aria-hidden="true"></i> 24-Hour Tension Curve &amp; Widget</h3>
-        <p>Tap to add, edit, or delete points with a configurable day cycle (e.g. <code>04:00 → 04:00</code>) and intervals (<strong>30 min</strong>, <strong>1 hour</strong>, or <strong>2 hours</strong>). Includes a <code>4×1</code> Material You home-screen widget (<code>1–10</code>) with tap-to-deselect and adjustable transparency to log without opening the app.</p>
+        <p>Easily add, edit, or delete tension points with a freely selectable day start time (e.g. <code>04:00 → 04:00</code>) and interval (max. 1 point per <strong>30 min</strong>, <strong>1 hour</strong>, or <strong>2 hours</strong>). Includes a home-screen widget with adjustable background transparency.</p>
       </div>
 
       <div class="lb-feature-card">
         <h3><i class="fa-solid fa-book" aria-hidden="true"></i> Daily Protocol (<em>Wochenprotokoll</em>)</h3>
-        <p>Card-based daily log with goal evaluation, pleasant &amp; difficult events, self-efficacy, distress, self-compassion, suicidal ideation, dissociation, sleep quality, therapy trust, pleasant activities, exercise, <em>New Ways</em>, problem behaviors (urge &amp; action), applied skills, hydration (mL), and weekly highlights. Freely customizable.</p>
+        <p>Card-based daily protocol with daily goal evaluation, daily events (pleasant event, unpleasant event, self-efficacy moment), distress, self-compassion, suicidal ideation, <em>New Ways</em>, problem behaviors (urge &amp; action), and more. All fields are freely customizable.</p>
       </div>
 
       <div class="lb-feature-card">
         <h3><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Weekly Review &amp; PDF Export</h3>
-        <p>Reorderable review modules: Weekly Goals, Events of the week, 7-day matrix, average tension curve, completeness, Crisis Analyses, and Dissociation Diary. Exports a printable A4 vector PDF following familiar DBT worksheet layouts. <a href="/files/logbook/example-weekly-report-en.pdf" target="_blank" rel="noopener">Preview sample PDF</a>.</p>
+        <p>Summarizes weekly goals, events of the week, weekly protocol, average tension curve, weekly completeness, and more. Allows exporting a printable A4 PDF modeled after classic DBT worksheets. <a href="/files/logbook/example-weekly-report-en.pdf" target="_blank" rel="noopener">Preview sample PDF</a>.</p>
       </div>
 
       <div class="lb-feature-card">
         <h3><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Skills Library &amp; Skill Chains</h3>
-        <p>Built-in DBT skills grouped into high distress, crisis survival, emotion regulation, and mindfulness, plus custom skills. Splits into separate <strong>High Tension</strong> and <strong>Dissociation</strong> chains when dissociation mode is enabled.</p>
+        <p>The app includes a selection of predefined skills (grouped into high distress, crisis survival, emotion regulation, and mindfulness). Custom skills can be added. When dissociation features are enabled, separate skill chains can be set up for <strong>High Tension</strong> and <strong>Dissociation</strong>.</p>
       </div>
 
       <div class="lb-feature-card">
         <h3><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i> Crisis Safety, Chain Analysis &amp; Dissociation Diary</h3>
-        <p>High tension (<code>≥ 7/10</code>) or elevated suicidal ideation opens your skill chain and emergency contacts — also always reachable via the floating emergency button. Log a 5-step <strong>Chain Analysis</strong> or <strong>Dissociation Diary</strong> to review in therapy.</p>
+        <p>High tension (<code>≥ 7/10</code>) or elevated suicidal ideation opens a popup with your skill chain and emergency contacts. The popup is also always reachable via the emergency button in the bottom right. At high tension, you can fill out a <strong>Chain Analysis</strong> or the <strong>Dissociation Diary</strong> so the situation can be discussed in therapy.</p>
       </div>
 
       <div class="lb-feature-card">
-        <h3><i class="fa-solid fa-sliders" aria-hidden="true"></i> Optional Dissociation Mode</h3>
-        <p>All dissociation-related features can be enabled or disabled in settings, keeping the app simpler when dissociation is not a concern.</p>
+        <h3><i class="fa-solid fa-sliders" aria-hidden="true"></i> Optional Dissociation Features</h3>
+        <p>All dissociation-related features can be enabled or disabled in settings. This keeps the app simpler when dissociation is not a concern.</p>
       </div>
 
       <div class="lb-feature-card">
-        <h3><i class="fa-solid fa-bell" aria-hidden="true"></i> Settings &amp; Local Reminders</h3>
-        <p>Global settings (theme, English/German language, default launch tab, day start time) are accessible from every tab, tab-specific settings stay where they belong, and optional daily local reminders can be set per tab.</p>
+        <h3><i class="fa-solid fa-bell" aria-hidden="true"></i> Settings &amp; Reminders</h3>
+        <p>Global settings (theme, English/German, default launch tab, day start time) are available on every tab, while tab-specific settings stay split across their respective tabs. Reminders can optionally be set per tab.</p>
       </div>
     </div>
 
     <div class="lb-callout-strip">
       <div class="lb-callout-strip__body">
         <h3><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Example Weekly PDF Report</h3>
-        <p>See what the exported A4 report looks like before installing — includes the weekly protocol matrix, daily tension curves with chain analyses, and the dissociation diary.</p>
+        <p>Here is an example PDF export with the weekly protocol matrix, tension curves, chain analyses, and dissociation diary.</p>
       </div>
       <div class="lb-callout-strip__action">
-        <a class="lb-btn lb-btn--secondary lb-btn--small" href="/files/logbook/example-weekly-report-en.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> View Sample PDF</a>
+        <a class="lb-btn lb-btn--secondary lb-btn--small" href="/files/logbook/example-weekly-report-en.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Open Sample PDF</a>
       </div>
     </div>
   </section>
@@ -207,18 +174,18 @@ redirect_from:
     <h2>Data safety &amp; privacy</h2>
     <div class="lb-safety-card">
       <ul class="lb-safety-list">
-        <li><strong>No data shared with third parties</strong> — there are no servers, accounts, cloud sync, analytics, or ads.</li>
-        <li><strong>Stored locally &amp; encrypted</strong> — all entries live exclusively on your device in an encrypted SQLite/SQLCipher database.</li>
+        <li><strong>No data shared with third parties:</strong> no connection to external servers, no accounts, no cloud sync, no tracking, and no ads.</li>
+        <li><strong>Stored locally &amp; encrypted:</strong> all entries are stored exclusively locally in an encrypted SQLite/SQLCipher database.</li>
         <li><strong>Cloud backup disabled</strong> — Android Auto Backup and device-to-device transfer are explicitly turned off.</li>
-        <li><strong>Encrypted user backups</strong> — export and restore <code>.logbook</code> snapshots protected with <strong>AES-256-GCM</strong> and a password you choose.</li>
+        <li><strong>Encrypted backups</strong> — export and restore <code>.logbook</code> snapshots with <strong>AES-256-GCM encryption</strong> and a password you choose.</li>
       </ul>
-      <p class="lb-safety-note">For full privacy details and source verification, see <a href="https://github.com/julia-king-edu/logbook-dbt/blob/main/PRIVACY.md">PRIVACY.md on GitHub</a>.</p>
+      <p class="lb-safety-note">Full privacy details and source code for verification: <a href="https://github.com/julia-king-edu/logbook-dbt/blob/main/PRIVACY.md">PRIVACY.md</a>.</p>
     </div>
   </section>
 
   <!-- Medical Disclaimer -->
   <div class="lb-disclaimer" role="note">
-    <p><strong>Disclaimer:</strong> Logbook is a self-help and therapy companion designed to digitize DBT worksheets. It is <strong>not</strong> a medical device, does not provide diagnosis or treatment, and is not a replacement for professional care or emergency services. If you are in immediate danger, contact your local emergency number.</p>
+    <p><strong>Disclaimer:</strong> Logbook is a self-help app developed in my free time to digitize DBT worksheets. It is <strong>not</strong> a medical device and does not replace professional care or emergency services. If you are in immediate danger, contact your local emergency number.</p>
   </div>
 
   <!-- Feedback & Bug Reports -->
@@ -227,61 +194,12 @@ redirect_from:
     <div class="lb-callout-strip">
       <div class="lb-callout-strip__body">
         <h3><i class="fa-regular fa-comment-dots" aria-hidden="true"></i> Share feedback or report an issue</h3>
-        <p>Found a bug, have a feature idea, or want to leave feedback? Open an issue on GitHub to help improve Logbook.</p>
+        <p>Found a bug, have a feature idea, or general feedback? Please open an issue on GitHub.</p>
       </div>
       <div class="lb-callout-strip__action">
         <a class="lb-btn lb-btn--ghost lb-btn--small" href="https://github.com/julia-king-edu/logbook-dbt/issues"><i class="fa-brands fa-github" aria-hidden="true"></i> Open GitHub Issues</a>
       </div>
     </div>
-  </section>
-
-  <!-- Supported Platforms -->
-  <section id="platforms">
-    <h2>Supported platforms</h2>
-    <div class="lb-table-wrap">
-      <table class="lb-table">
-        <thead>
-          <tr>
-            <th>Platform</th>
-            <th>Status</th>
-            <th>Notes</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Android</strong></td>
-            <td>Supported</td>
-            <td>SQLCipher (<code>sqlcipher_flutter_libs</code>), local notifications, Material You</td>
-          </tr>
-          <tr>
-            <td><strong>iOS</strong></td>
-            <td>Theoretically Compatible</td>
-            <td>SQLCipher, local notifications</td>
-          </tr>
-          <tr>
-            <td><strong>Linux</strong></td>
-            <td>Theoretically Compatible</td>
-            <td>Native SQLite/SQLCipher, local notifications, <code>.desktop</code> entry included; install <code>gst-plugins-good</code> for MP3 playback in Wise Mind Meditation</td>
-          </tr>
-          <tr>
-            <td><strong>macOS</strong></td>
-            <td>Theoretically Compatible</td>
-            <td>Native SQLite/SQLCipher</td>
-          </tr>
-          <tr>
-            <td><strong>Windows</strong></td>
-            <td>Theoretically Compatible</td>
-            <td>Native SQLite/SQLCipher</td>
-          </tr>
-          <tr>
-            <td><strong>Web</strong></td>
-            <td>Not Supported</td>
-            <td><code>web/</code> exists in the repo, but persistence currently relies on <code>dart:io</code> / <code>NativeDatabase</code></td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="lb-section-lead">Prebuilt releases are currently only provided for Android.</p>
   </section>
 
   <!-- Developer Info (Collapsible) -->

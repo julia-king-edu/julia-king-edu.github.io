@@ -1,12 +1,17 @@
 ---
 layout: archive
 title: "Teaching"
-permalink: /teaching/
+permalink: /en/teaching/
+lang: en
+alt_url: /de/teaching/
 author_profile: true
+redirect_from:
+  - /teaching/
 ---
 
 {% include base_path %}
 
-{% for post in site.teaching reversed %}
+{% assign teaching_en = site.teaching | where: "lang", "en" %}
+{% for post in teaching_en reversed %}
   {% include archive-single.html %}
 {% endfor %}

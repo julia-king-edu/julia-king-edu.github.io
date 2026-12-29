@@ -1,0 +1,15 @@
+---
+layout: archive
+title: "Lehre"
+permalink: /de/teaching/
+lang: de
+alt_url: /en/teaching/
+author_profile: true
+---
+
+{% include base_path %}
+
+{% assign teaching_de = site.teaching | where: "lang", "de" %}
+{% for post in teaching_de reversed %}
+  {% include archive-single.html %}
+{% endfor %}

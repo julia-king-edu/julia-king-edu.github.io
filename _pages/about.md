@@ -1,5 +1,7 @@
 ---
-permalink: /
+permalink: /en/
+lang: en
+alt_url: /de/
 title: "Julia King"
 author_profile: true
 redirect_from:
@@ -7,12 +9,12 @@ redirect_from:
   - /about.html
 ---
 
-**Latest project:** [Logbook](/logbook/) — a local-first, privacy-focused Dialectical Behavior Therapy (DBT) companion app built with Flutter. ([Source on GitHub](https://github.com/julia-king-edu/logbook-dbt))
+**Latest project:** [Logbook](/en/logbook/) — a local companion app for Dialectical Behavior Therapy (DBT), built with Flutter. ([Source on GitHub](https://github.com/julia-king-edu/logbook-dbt))
 
 ---
 
-Hi, I'm Julia. I recently finished my **M.Sc. in Social and Economic Data Science** at the University of Konstanz (December 2026). Before that, I completed a **B.Ed. in Political Science & English** there in 2022.
+Hello, I'm Julia. I recently finished my **M.Sc. in Social and Economic Data Science** at the University of Konstanz (December 2026). Before that, I completed a **B.Ed. in Political Science & English** there in 2022.
 
-I work with quantitative methods, network analysis, and social media data, and I also like building small, practical software tools—most recently [Logbook](/logbook/). During my studies, I worked as a research assistant and spent several years tutoring undergraduate courses in Statistics and Empirical Research Methods.
+I work with quantitative methods, especially in the context of network analysis and/or social media data, and I enjoy developing small software projects of my own—most recently [Logbook](/en/logbook/). During my studies, I worked as a research assistant and spent several years tutoring undergraduate courses in Statistics and Empirical Research Methods.
 
-You can find my [CV](/cv/), [teaching](/teaching/) overview, and code on [GitHub](https://github.com/julia-king-edu).
+This website also includes my [CV](/en/cv/) and an overview of my [teaching](/en/teaching/). My code is available on [GitHub](https://github.com/julia-king-edu).

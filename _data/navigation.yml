@@ -1,25 +1,22 @@
-# main links links
-main:
+# main links
+main: &main_en
   - title: "Logbook"
-    url: /logbook/
+    url: /en/logbook/
 
   - title: "CV"
-    url: /cv/
-  
-  # - title: "Publications"
-  #   url: /publications/
-
-  # - title: "Talks"
-  #   url: /talks/    
+    url: /en/cv/
 
   - title: "Teaching"
-    url: /teaching/    
-    
-  # - title: "Portfolio"
-  #   url: /portfolio/
-        
-  # - title: "Blog Posts"
-  #   url: /year-archive/
-    
-  # - title: "Guide"
-  #   url: /markdown/
+    url: /en/teaching/
+
+main_en: *main_en
+
+main_de:
+  - title: "Logbook"
+    url: /de/logbook/
+
+  - title: "Lebenslauf"
+    url: /de/cv/
+
+  - title: "Lehre"
+    url: /de/teaching/
