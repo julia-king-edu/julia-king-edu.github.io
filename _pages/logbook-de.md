@@ -30,10 +30,8 @@ Logbook wird direkt über GitHub Releases bereitgestellt.
 
 [Obtainium](https://github.com/ImranR98/Obtainium) installiert Logbook direkt aus den GitHub Releases und ermöglicht automatische Updates.
 
-[Zu Obtainium hinzufügen](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.jk.logbook%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fjulia-king-edu%2Flogbook-dbt%22%2C%22author%22%3A%22julia-king-edu%22%2C%22name%22%3A%22Logbook%22%7D){: .btn .btn--primary}
-
 1. Installiere **Obtainium** über die [Obtainium Website](https://obtainium.imranr.dev/) oder F-Droid.
-2. Der Button **Zu Obtainium hinzufügen** fügt die App zu Obtainium hinzu. *(Alternativ manuell in Obtainium: **Hinzufügen** → `https://github.com/julia-king-edu/logbook-dbt` bei **Quell-URL der App** einfügen → **+**.)*
+2. [Zu Obtainium hinzufügen](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.jk.logbook%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fjulia-king-edu%2Flogbook-dbt%22%2C%22author%22%3A%22julia-king-edu%22%2C%22name%22%3A%22Logbook%22%7D){: .btn .btn--primary} anklicken. Die Obtainium App öffnet sich. *(Alternativ manuell in Obtainium: **Hinzufügen** → `https://github.com/julia-king-edu/logbook-dbt` bei **Quell-URL der App** einfügen → **+**.)*
 3. Falls nötig, bestätige, dass Obtainium Apps installieren darf.
 4. Obtainium benachrichtigt, sobald neue Versionen verfügbar sind.
 
